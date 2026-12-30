@@ -1,5 +1,16 @@
 # terraform-aws-nat-instance [![CircleCI](https://circleci.com/gh/int128/terraform-aws-nat-instance.svg?style=shield)](https://circleci.com/gh/int128/terraform-aws-nat-instance)
 
+> [!WARNING]
+> **Deprecated.** This module has moved to
+> [truemark/terraform-aws-modules](https://github.com/truemark/terraform-aws-modules/tree/main/modules/networking/nat-instance)
+> and no longer receives updates here. Published versions stay available, but
+> new work should use:
+>
+> ```hcl
+> source  = "truemark/modules/aws//modules/networking/nat-instance"
+> version = "~> 0.2"
+> ```
+
 This is a Terraform module which provisions a NAT instance.
 
 Features:

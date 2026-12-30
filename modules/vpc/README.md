@@ -1,5 +1,16 @@
 # TrueMark AWS VPC
 
+> [!WARNING]
+> **Deprecated.** This module has moved to
+> [truemark/terraform-aws-modules](https://github.com/truemark/terraform-aws-modules/tree/main/modules/networking/vpc)
+> and no longer receives updates here. Published versions stay available, but
+> new work should use:
+>
+> ```hcl
+> source  = "truemark/modules/aws//modules/networking/vpc"
+> version = "~> 0.2"
+> ```
+
 This module wraps HashiCorp's VPC module and provides a setup that matches TrueMark's standard layout and design.
 
 
