@@ -2,13 +2,13 @@
 
 > [!WARNING]
 > **Deprecated.** This module has moved to
-> [truemark/terraform-aws-modules](https://github.com/truemark/terraform-aws-modules/tree/main/modules/networking/vpc)
+> [truemark/terraform-aws-modules](https://github.com/truemark/terraform-aws-modules/tree/main/modules/vpc)
 > and no longer receives updates here. Published versions stay available, but
 > new work should use:
 >
 > ```hcl
-> source  = "truemark/modules/aws//modules/networking/vpc"
-> version = "~> 0.2"
+> source  = "truemark/modules/aws//modules/vpc"
+> version = "~> 0.3"
 > ```
 
 This module wraps HashiCorp's VPC module and provides a setup that matches TrueMark's standard layout and design.
