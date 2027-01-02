@@ -2,13 +2,13 @@
 
 > [!WARNING]
 > **Deprecated.** This module has moved to
-> [truemark/terraform-aws-modules](https://github.com/truemark/terraform-aws-modules/tree/main/modules/networking/nat-instance)
+> [truemark/terraform-aws-modules](https://github.com/truemark/terraform-aws-modules/tree/main/modules/nat-instance)
 > and no longer receives updates here. Published versions stay available, but
 > new work should use:
 >
 > ```hcl
-> source  = "truemark/modules/aws//modules/networking/nat-instance"
-> version = "~> 0.2"
+> source  = "truemark/modules/aws//modules/nat-instance"
+> version = "~> 0.3"
 > ```
 
 This is a Terraform module which provisions a NAT instance.

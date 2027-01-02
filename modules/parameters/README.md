@@ -2,13 +2,13 @@
 
 > [!WARNING]
 > **Deprecated.** This module has moved to
-> [truemark/terraform-aws-modules](https://github.com/truemark/terraform-aws-modules/tree/main/modules/networking/network-parameters)
+> [truemark/terraform-aws-modules](https://github.com/truemark/terraform-aws-modules/tree/main/modules/network-parameters)
 > and no longer receives updates here. Published versions stay available, but
 > new work should use:
 >
 > ```hcl
-> source  = "truemark/modules/aws//modules/networking/network-parameters"
-> version = "~> 0.2"
+> source  = "truemark/modules/aws//modules/network-parameters"
+> version = "~> 0.3"
 > ```
 
 This module stores and retrieves network infrastructure identifiers using
